@@ -1,67 +1,67 @@
 Stock Symbol,Company Name,Current Price,10 EMA,In Uptrend,Distance %,EMA Touched,Touch Date,Touch Distance %,Is Consolidating,Volatility Ratio,Avg Distance from EMA,EMA Rising,Final Result,Failure Reason
-RELIANCE.NS,Reliance Industries,1244.0,1286.24,False,,False,,,False,,,False,FAIL,Not in uptrend
-HDFCBANK.NS,HDFC Bank,877.5,869.17,True,0.96,True,2026-12-17,0.0,True,0.0185,1.17,True,PASS,
-BHARTIARTL.NS,Bharti Airtel,2038.0,2035.11,True,0.14,True,2026-12-17,0.0,False,0.0188,1.26,False,FAIL,EMA not rising
-TCS.NS,Tata Consultancy Services,2495.0,2587.46,False,,False,,,False,,,False,FAIL,Not in uptrend
-ICICIBANK.NS,ICICI Bank,1659.5,1655.74,True,0.23,True,2026-12-17,0.0,True,0.0163,1.05,True,PASS,
-SBIN.NS,State Bank of India,1082.8,1111.69,False,,False,,,False,,,False,FAIL,Not in uptrend
-INFY.NS,Infosys,1095.2,1164.56,False,,False,,,False,,,False,FAIL,Not in uptrend
-BAJFINANCE.NS,Bajaj Finance,1072.6,1085.39,False,,False,,,False,,,False,FAIL,Not in uptrend
-LT.NS,Larsen & Toubro,4290.0,4207.42,True,1.96,True,2026-12-17,0.0,True,0.0166,0.98,True,PASS,
-HINDUNILVR.NS,Hindustan Unilever,2167.0,2181.75,False,,False,,,False,,,False,FAIL,Not in uptrend
-LICI.NS,LIC of India,413.9,411.08,True,0.69,True,2026-12-17,0.0,True,0.0151,0.72,True,PASS,
-MARUTI.NS,Maruti Suzuki,13507.0,13604.16,False,,False,,,False,,,False,FAIL,Not in uptrend
-M&M.NS,Mahindra & Mahindra,3492.4,3464.82,True,0.8,True,2026-12-17,0.0,True,0.0225,1.17,True,PASS,
-HCLTECH.NS,HCL Technologies,1433.5,1487.92,False,,False,,,False,,,False,FAIL,Not in uptrend
-ITC.NS,ITC,304.4,301.67,True,0.9,True,2026-12-17,0.0,False,0.0196,0.57,False,FAIL,EMA not rising
-KOTAKBANK.NS,Kotak Bank,518.9,517.34,True,0.3,True,2026-12-17,0.0,True,0.0227,0.92,True,PASS,
-SUNPHARMA.NS,Sun Pharmaceutical,2075.0,1991.83,True,4.18,True,2026-12-17,0.08,True,0.021,2.34,True,PASS,
-AXISBANK.NS,Axis Bank,1429.7,1436.86,False,,False,,,False,,,False,FAIL,Not in uptrend
-TITAN.NS,Titan,4694.6,4738.92,False,,False,,,False,,,False,FAIL,Not in uptrend
-ULTRACEMCO.NS,UltraTech Cement,12050.0,12165.56,False,,False,,,False,,,False,FAIL,Not in uptrend
-NTPC.NS,NTPC,318.0,319.57,False,,False,,,False,,,False,FAIL,Not in uptrend
+RELIANCE.NS,Reliance Industries,1246.0,1278.92,False,,False,,,False,,,False,FAIL,Not in uptrend
+HDFCBANK.NS,HDFC Bank,876.45,870.49,True,0.68,True,2026-12-18,0.0,True,0.0174,1.11,True,PASS,
+BHARTIARTL.NS,Bharti Airtel,2002.4,2029.16,False,,False,,,False,,,False,FAIL,Not in uptrend
+TCS.NS,Tata Consultancy Services,2540.0,2578.83,False,,False,,,False,,,False,FAIL,Not in uptrend
+ICICIBANK.NS,ICICI Bank,1636.3,1652.21,False,,False,,,False,,,False,FAIL,Not in uptrend
+SBIN.NS,State Bank of India,1112.0,1111.75,True,0.02,True,2026-12-18,0.0,False,0.0203,0.97,False,FAIL,EMA not rising
+INFY.NS,Infosys,1098.9,1152.62,False,,False,,,False,,,False,FAIL,Not in uptrend
+BAJFINANCE.NS,Bajaj Finance,1088.0,1085.86,True,0.2,True,2026-12-18,0.0,False,0.0263,0.68,False,FAIL,EMA not rising
+LT.NS,Larsen & Toubro,4324.8,4228.76,True,2.27,True,2026-12-18,0.0,True,0.0171,1.17,True,PASS,
+HINDUNILVR.NS,Hindustan Unilever,2177.6,2180.99,False,,False,,,False,,,False,FAIL,Not in uptrend
+LICI.NS,LIC of India,414.6,411.72,True,0.7,True,2026-12-18,0.0,True,0.015,0.76,True,PASS,
+MARUTI.NS,Maruti Suzuki,13576.0,13599.04,False,,False,,,False,,,False,FAIL,Not in uptrend
+M&M.NS,Mahindra & Mahindra,3462.0,3464.3,False,,False,,,False,,,False,FAIL,Not in uptrend
+HCLTECH.NS,HCL Technologies,1446.1,1480.32,False,,False,,,False,,,False,FAIL,Not in uptrend
+ITC.NS,ITC,305.0,302.28,True,0.9,True,2026-12-18,0.0,False,0.0193,0.65,False,FAIL,EMA not rising
+KOTAKBANK.NS,Kotak Bank,520.85,517.98,True,0.55,True,2026-12-18,0.0,True,0.0203,0.65,True,PASS,
+SUNPHARMA.NS,Sun Pharmaceutical,2170.8,2024.37,True,7.23,True,2026-12-18,0.08,True,0.024,2.94,True,PASS,
+AXISBANK.NS,Axis Bank,1405.4,1431.14,False,,False,,,False,,,False,FAIL,Not in uptrend
+TITAN.NS,Titan,4662.6,4725.04,False,,False,,,False,,,False,FAIL,Not in uptrend
+ULTRACEMCO.NS,UltraTech Cement,12119.0,12157.1,False,,False,,,False,,,False,FAIL,Not in uptrend
+NTPC.NS,NTPC,322.55,320.11,True,0.76,True,2026-12-18,0.0,False,0.0187,0.92,False,FAIL,EMA not rising
 BAJAJ.NS,Bajaj Finserv,,,False,,False,,,False,,,False,FAIL,Insufficient data
-ADANIPORTS.NS,Adani Ports & SEZ,1832.2,1865.56,False,,False,,,False,,,False,FAIL,Not in uptrend
-OIL.NS,Oil & Natural Gas Corporation,423.6,427.0,False,,False,,,False,,,False,FAIL,Not in uptrend
+ADANIPORTS.NS,Adani Ports & SEZ,1825.4,1858.25,False,,False,,,False,,,False,FAIL,Not in uptrend
+OIL.NS,Oil & Natural Gas Corporation,431.5,427.82,True,0.86,True,2026-12-18,0.0,False,0.0184,0.95,False,FAIL,EMA not rising
 HINDUSTAN.NS,Hindustan Aeronautics,,,False,,False,,,False,,,False,FAIL,Insufficient data
-BEL.NS,Bharat Electronics,423.0,420.28,True,0.65,True,2026-12-17,0.0,True,0.0191,1.25,True,PASS,
-JSWSTEEL.NS,JSW Steel,1312.4,1317.37,False,,False,,,False,,,False,FAIL,Not in uptrend
-WIPRO.NS,Wipro,187.7,193.97,False,,False,,,False,,,False,FAIL,Not in uptrend
-ETERNAL.NS,Eternal,412.35,399.62,True,3.19,True,2026-12-17,0.47,True,0.0244,3.35,True,PASS,
-ASIANPAINT.NS,Asian Paints,2559.4,2585.92,False,,False,,,False,,,False,FAIL,Not in uptrend
+BEL.NS,Bharat Electronics,419.2,420.08,False,,False,,,False,,,False,FAIL,Not in uptrend
+JSWSTEEL.NS,JSW Steel,1325.4,1318.83,True,0.5,True,2026-12-18,0.0,False,0.019,1.17,False,FAIL,EMA not rising
+WIPRO.NS,Wipro,186.8,192.67,False,,False,,,False,,,False,FAIL,Not in uptrend
+ETERNAL.NS,Eternal,410.25,401.55,True,2.17,True,2026-12-18,0.47,True,0.0248,3.55,True,PASS,
+ASIANPAINT.NS,Asian Paints,2536.7,2576.97,False,,False,,,False,,,False,FAIL,Not in uptrend
 HINDUSTAN.NS,Hindustan Zinc,,,False,,False,,,False,,,False,FAIL,Insufficient data
-BAJAJ-AUTO.NS,Bajaj Auto,10311.0,10434.03,False,,False,,,False,,,False,FAIL,Not in uptrend
-COALINDIA.NS,Coal India,387.3,387.29,True,0.0,True,2026-12-17,0.0,False,0.0133,0.47,False,FAIL,EMA not rising
-ADANIENT.NS,Adani Enterprises,2401.7,2489.83,False,,False,,,False,,,False,FAIL,Not in uptrend
-POWERGRID.NS,Power Grid Corporation of India,267.05,265.66,True,0.52,True,2026-12-17,0.0,False,0.0189,0.75,False,FAIL,EMA not rising
-NESTLEIND.NS,Nestle,1302.0,1298.42,True,0.28,True,2026-12-17,0.0,False,0.0192,0.62,False,FAIL,EMA not rising
+BAJAJ-AUTO.NS,Bajaj Auto,10351.0,10418.93,False,,False,,,False,,,False,FAIL,Not in uptrend
+COALINDIA.NS,Coal India,388.15,387.45,True,0.18,True,2026-12-18,0.0,False,0.0134,0.41,False,FAIL,EMA not rising
+ADANIENT.NS,Adani Enterprises,2385.8,2470.91,False,,False,,,False,,,False,FAIL,Not in uptrend
+POWERGRID.NS,Power Grid Corporation of India,266.4,265.8,True,0.23,True,2026-12-18,0.0,False,0.0185,0.6,False,FAIL,EMA not rising
+NESTLEIND.NS,Nestle,1318.1,1302.0,True,1.24,True,2026-12-18,0.0,False,0.0201,0.69,False,FAIL,EMA not rising
 AVENUE.NS,Avenue Supermarts DMart,,,False,,False,,,False,,,False,FAIL,Insufficient data
-VEDL.NS,Vedanta,226.36,233.85,False,,False,,,False,,,False,FAIL,Not in uptrend
-IOC.NS,Indian Oil Corporation,142.42,144.78,False,,False,,,False,,,False,FAIL,Not in uptrend
-TATASTEEL.NS,Tata Steel,162.11,162.51,False,,False,,,False,,,False,FAIL,Not in uptrend
-HINDALCO.NS,Hindalco Industries,914.15,918.95,False,,False,,,False,,,False,FAIL,Not in uptrend
-SBILIFE.NS,SBI Life Insurance,1812.5,1809.22,True,0.18,True,2026-12-17,0.0,False,0.0223,0.82,False,FAIL,EMA not rising
-EICHERMOT.NS,Eicher Motors,8356.0,8296.27,True,0.72,True,2026-12-17,0.07,True,0.0185,1.34,True,PASS,
+VEDL.NS,Vedanta,230.74,233.29,False,,False,,,False,,,False,FAIL,Not in uptrend
+IOC.NS,Indian Oil Corporation,145.0,144.82,True,0.13,True,2026-12-18,0.0,True,0.0215,0.99,True,PASS,
+TATASTEEL.NS,Tata Steel,163.04,162.6,True,0.27,True,2026-12-18,0.0,False,0.0162,0.9,False,FAIL,EMA not rising
+HINDALCO.NS,Hindalco Industries,925.6,920.16,True,0.59,True,2026-12-18,0.0,True,0.0192,0.74,True,PASS,
+SBILIFE.NS,SBI Life Insurance,1809.7,1809.31,True,0.02,True,2026-12-18,0.0,False,0.0225,0.76,False,FAIL,EMA not rising
+EICHERMOT.NS,Eicher Motors,8411.0,8317.13,True,1.13,True,2026-12-18,0.07,True,0.0187,1.4,True,PASS,
 INTERGLOBE.NS,Interglobe Aviation,,,False,,False,,,False,,,False,FAIL,Insufficient data
-GRASIM.NS,Grasim Industries,3107.8,3126.32,False,,False,,,False,,,False,FAIL,Not in uptrend
+GRASIM.NS,Grasim Industries,3136.8,3128.22,True,0.27,True,2026-12-18,0.0,True,0.0222,0.66,True,PASS,
 JIO.NS,Jio Financial Services,,,False,,False,,,False,,,False,FAIL,Insufficient data
-SHRIRAMFIN.NS,Shriram Finance,871.6,899.91,False,,False,,,False,,,False,FAIL,Not in uptrend
+SHRIRAMFIN.NS,Shriram Finance,889.0,897.93,False,,False,,,False,,,False,FAIL,Not in uptrend
 TVS.NS,TVS Motors,,,False,,False,,,False,,,False,FAIL,Insufficient data
 LTI.NS,LTI Mindtree,,,False,,False,,,False,,,False,FAIL,Insufficient data
-DLF.NS,DLF,807.05,799.22,True,0.98,True,2026-12-17,0.0,True,0.0254,0.77,True,PASS,
-ADANIGREEN.NS,Adani Green Energy,1112.8,1170.55,False,,False,,,False,,,False,FAIL,Not in uptrend
+DLF.NS,DLF,793.0,798.09,False,,False,,,False,,,False,FAIL,Not in uptrend
+ADANIGREEN.NS,Adani Green Energy,1122.9,1161.89,False,,False,,,False,,,False,FAIL,Not in uptrend
 DIVIS.NS,Divis Laboratories,,,False,,False,,,False,,,False,FAIL,Insufficient data
-IRFC.NS,IRFC,77.4,78.81,False,,False,,,False,,,False,FAIL,Not in uptrend
+IRFC.NS,IRFC,76.7,78.43,False,,False,,,False,,,False,FAIL,Not in uptrend
 VARUN.NS,Varun Beverages,,,False,,False,,,False,,,False,FAIL,Insufficient data
-BPCL.NS,Bharat Petroleum,295.3,298.64,False,,False,,,False,,,False,FAIL,Not in uptrend
-HDFCLIFE.NS,HDFC Life Insurance,604.0,596.79,True,1.21,True,2026-12-17,0.0,True,0.0244,1.42,True,PASS,
-M&M.NS,Tech Mahindra,3492.4,3464.82,True,0.8,True,2026-12-17,0.0,True,0.0225,1.17,True,PASS,
+BPCL.NS,Bharat Petroleum,297.2,298.38,False,,False,,,False,,,False,FAIL,Not in uptrend
+HDFCLIFE.NS,HDFC Life Insurance,596.7,596.78,False,,False,,,False,,,False,FAIL,Not in uptrend
+M&M.NS,Tech Mahindra,3462.0,3464.3,False,,False,,,False,,,False,FAIL,Not in uptrend
 BANK.NS,Bank of Baroda,,,False,,False,,,False,,,False,FAIL,Insufficient data
-TRENT.NS,Trent,3221.0,3233.94,False,,False,,,False,,,False,FAIL,Not in uptrend
+TRENT.NS,Trent,3195.9,3227.02,False,,False,,,False,,,False,FAIL,Not in uptrend
 MUTHOOT.NS,Muthoot Finance,,,False,,False,,,False,,,False,FAIL,Insufficient data
-PIDILITIND.NS,Pidilite Industries,1600.7,1607.91,False,,False,,,False,,,False,FAIL,Not in uptrend
+PIDILITIND.NS,Pidilite Industries,1602.3,1606.89,False,,False,,,False,,,False,FAIL,Not in uptrend
 CHOLAMANDALAM.NS,Cholamandalam Investment,,,False,,False,,,False,,,False,FAIL,Insufficient data
-BRITANNIA.NS,Britannia Industries,4880.0,4908.19,False,,False,,,False,,,False,FAIL,Not in uptrend
+BRITANNIA.NS,Britannia Industries,4898.2,4906.38,False,,False,,,False,,,False,FAIL,Not in uptrend
 PUNJAB.NS,Punjab National Bank,,,False,,False,,,False,,,False,FAIL,Insufficient data
 CANARA.NS,Canara Bank,,,False,,False,,,False,,,False,FAIL,Insufficient data
 AMBUJA.NS,Ambuja Cements,,,False,,False,,,False,,,False,FAIL,Insufficient data
@@ -70,56 +70,56 @@ TORRENT.NS,Torrent Pharmaceuticals,,,False,,False,,,False,,,False,FAIL,Insuffici
 SAMVARDHANA.NS,Samvardhana Motherson International,,,False,,False,,,False,,,False,FAIL,Insufficient data
 VODAFONE.NS,Vodafone Idea,,,False,,False,,,False,,,False,FAIL,Insufficient data
 ADANI.NS,Adani Energy Solutions,,,False,,False,,,False,,,False,FAIL,Insufficient data
-GODREJCP.NS,Godrej Consumer Products,895.9,904.05,False,,False,,,False,,,False,FAIL,Not in uptrend
-TATAPOWER.NS,Tata Power,327.0,326.84,True,0.05,True,2026-12-17,0.0,False,0.016,0.52,False,FAIL,EMA not rising
+GODREJCP.NS,Godrej Consumer Products,889.6,901.42,False,,False,,,False,,,False,FAIL,Not in uptrend
+TATAPOWER.NS,Tata Power,322.95,326.14,False,,False,,,False,,,False,FAIL,Not in uptrend
 BAJAJ.NS,Bajaj Holdings & Investments,,,False,,False,,,False,,,False,FAIL,Insufficient data
 CUMMINS.NS,Cummins,,,False,,False,,,False,,,False,FAIL,Insufficient data
 POWER.NS,Power Finance Corporation,,,False,,False,,,False,,,False,FAIL,Insufficient data
-CIPLA.NS,Cipla,1520.5,1497.35,True,1.55,True,2026-12-17,0.39,True,0.0201,1.81,True,PASS,
+CIPLA.NS,Cipla,1589.5,1514.1,True,4.98,True,2026-12-18,0.16,True,0.023,2.13,True,PASS,
 UNION.NS,Union Bank of India,,,False,,False,,,False,,,False,FAIL,Insufficient data
-HEROMOTOCO.NS,Hero Motocorp,5253.0,5367.55,False,,False,,,False,,,False,FAIL,Not in uptrend
-POLYCAB.NS,Polycab,7431.5,7455.13,False,,False,,,False,,,False,FAIL,Not in uptrend
+HEROMOTOCO.NS,Hero Motocorp,5338.0,5362.18,False,,False,,,False,,,False,FAIL,Not in uptrend
+POLYCAB.NS,Polycab,7337.0,7433.65,False,,False,,,False,,,False,FAIL,Not in uptrend
 INDUS.NS,Indus Towers,,,False,,False,,,False,,,False,FAIL,Insufficient data
 BOSCH.NS,Bosch,,,False,,False,,,False,,,False,FAIL,Insufficient data
 INDIAN.NS,Indian Bank,,,False,,False,,,False,,,False,FAIL,Insufficient data
 TATA.NS,Tata Consumer Products,,,False,,False,,,False,,,False,FAIL,Insufficient data
-GAIL.NS,GAIL,187.01,192.53,False,,False,,,False,,,False,FAIL,Not in uptrend
+GAIL.NS,GAIL,189.53,191.98,False,,False,,,False,,,False,FAIL,Not in uptrend
 HDFC.NS,HDFC AMC,,,False,,False,,,False,,,False,FAIL,Insufficient data
 GMR.NS,GMR Airports,,,False,,False,,,False,,,False,FAIL,Insufficient data
 SOLAR.NS,Solar Industries,,,False,,False,,,False,,,False,FAIL,Insufficient data
 ASHOK.NS,Ashok Leyland,,,False,,False,,,False,,,False,FAIL,Insufficient data
-SIEMENS.NS,Siemens,3807.0,3713.8,True,2.51,True,2026-12-17,0.0,True,0.0253,0.78,True,PASS,
-ABB.NS,ABB,7540.0,7409.11,True,1.77,True,2026-12-17,0.0,True,0.0232,1.39,True,PASS,
+SIEMENS.NS,Siemens,3757.3,3721.71,True,0.96,True,2026-12-18,0.0,True,0.0247,0.87,True,PASS,
+ABB.NS,ABB,7507.5,7427.0,True,1.08,True,2026-12-18,0.05,True,0.0231,1.21,True,PASS,
 JINDAL.NS,Jindal Steel,,,False,,False,,,False,,,False,FAIL,Insufficient data
-BSE.NS,BSE,3953.0,4034.44,False,,False,,,False,,,False,FAIL,Not in uptrend
-LODHA.NS,Lodha Developers,1235.0,1230.0,True,0.41,True,2026-12-17,0.0,False,0.0364,1.87,False,FAIL,EMA not rising
-SWIGGY.NS,Swiggy,209.04,202.12,True,3.42,True,2026-12-17,0.72,False,0.0746,5.91,True,FAIL,High volatility (0.0746 >= 0.05)
+BSE.NS,BSE,4317.1,4085.83,True,5.66,True,2026-12-18,0.0,True,0.0308,1.6,True,PASS,
+LODHA.NS,Lodha Developers,1230.0,1230.0,False,,False,,,False,,,False,FAIL,Not in uptrend
+SWIGGY.NS,Swiggy,213.0,204.1,True,4.36,True,2026-12-18,0.72,False,0.0726,6.02,True,FAIL,High volatility (0.0726 >= 0.05)
 INDIAN.NS,Indian Hotels Company,,,False,,False,,,False,,,False,FAIL,Insufficient data
-HINDPETRO.NS,Hindustan Petroleum,390.75,388.82,True,0.5,True,2026-12-17,0.13,True,0.0218,0.93,True,PASS,
-DRREDDY.NS,Dr Reddys Laboratories,1395.1,1391.65,True,0.25,True,2026-12-17,0.0,True,0.0245,1.6,True,PASS,
+HINDPETRO.NS,Hindustan Petroleum,393.0,389.58,True,0.88,True,2026-12-18,0.13,True,0.0237,0.98,True,PASS,
+DRREDDY.NS,Dr Reddys Laboratories,1385.7,1390.57,False,,False,,,False,,,False,FAIL,Not in uptrend
 BHARAT.NS,Bharat Heavy Electricals,,,False,,False,,,False,,,False,FAIL,Insufficient data
 MAX.NS,Max Healthcare Institute,,,False,,False,,,False,,,False,FAIL,Insufficient data
-APOLLOHOSP.NS,Apollo Hospitals,9575.5,9421.04,True,1.64,True,2026-12-17,0.06,True,0.016,1.53,True,PASS,
+APOLLOHOSP.NS,Apollo Hospitals,9628.0,9458.67,True,1.79,True,2026-12-18,0.06,True,0.0163,1.55,True,PASS,
 CG.NS,CG Power & Industrial Solutions,,,False,,False,,,False,,,False,FAIL,Insufficient data
 MAZAGON.NS,Mazagon Dock Shipbuilders,,,False,,False,,,False,,,False,FAIL,Insufficient data
 UNITED.NS,United Spirits,,,False,,False,,,False,,,False,FAIL,Insufficient data
 REC.NS,REC,,,False,,False,,,False,,,False,FAIL,Insufficient data
-PERSISTENT.NS,Persistent Systems,6195.0,6301.46,False,,False,,,False,,,False,FAIL,Not in uptrend
-MARICO.NS,Marico,957.35,944.68,True,1.34,True,2026-12-17,0.0,True,0.0184,0.99,True,PASS,
+PERSISTENT.NS,Persistent Systems,6429.0,6324.65,True,1.65,True,2026-12-18,0.0,True,0.0278,1.46,True,PASS,
+MARICO.NS,Marico,972.0,949.65,True,2.35,True,2026-12-18,0.0,True,0.0201,1.19,True,PASS,
 ICICI.NS,ICICI Lombard General Insurance,,,False,,False,,,False,,,False,FAIL,Insufficient data
 ICICI.NS,ICICI Prudential Life Insurance,,,False,,False,,,False,,,False,FAIL,Insufficient data
 SHREE.NS,Shree Cement,,,False,,False,,,False,,,False,FAIL,Insufficient data
-LUPIN.NS,Lupin,2202.1,2123.02,True,3.72,True,2026-12-17,0.0,True,0.0204,1.23,True,PASS,
+LUPIN.NS,Lupin,2285.0,2152.47,True,6.16,True,2026-12-18,0.0,True,0.0223,1.78,True,PASS,
 ADITYA.NS,Aditya Birla Capital,,,False,,False,,,False,,,False,FAIL,Insufficient data
-DABUR.NS,Dabur India,394.35,400.52,False,,False,,,False,,,False,FAIL,Not in uptrend
+DABUR.NS,Dabur India,394.05,399.34,False,,False,,,False,,,False,FAIL,Not in uptrend
 ZYDUS.NS,Zydus Life Science,,,False,,False,,,False,,,False,FAIL,Insufficient data
-MANKIND.NS,Mankind Pharma,2810.7,2776.15,True,1.24,True,2026-12-17,0.09,True,0.0182,1.34,True,PASS,
-SRF.NS,SRF,2668.0,2648.33,True,0.74,True,2026-12-17,0.0,True,0.0253,1.58,True,PASS,
-HAVELLS.NS,Havells,1080.0,1099.91,False,,False,,,False,,,False,FAIL,Not in uptrend
+MANKIND.NS,Mankind Pharma,2832.5,2786.39,True,1.65,True,2026-12-18,0.09,True,0.0188,1.34,True,PASS,
+SRF.NS,SRF,2666.5,2651.64,True,0.56,True,2026-12-18,0.0,True,0.025,1.51,True,PASS,
+HAVELLS.NS,Havells,1073.0,1095.02,False,,False,,,False,,,False,FAIL,Not in uptrend
 JSW.NS,JSW Energy,,,False,,False,,,False,,,False,FAIL,Insufficient data
 INFO.NS,Info Edge,,,False,,False,,,False,,,False,FAIL,Insufficient data
 ONE.NS,One 97 Communications,,,False,,False,,,False,,,False,FAIL,Insufficient data
-NHPC.NS,NHPC,76.36,77.12,False,,False,,,False,,,False,FAIL,Not in uptrend
+NHPC.NS,NHPC,76.2,76.95,False,,False,,,False,,,False,FAIL,Not in uptrend
 HITACHI.NS,Hitachi Energy,,,False,,False,,,False,,,False,FAIL,Insufficient data
 SBI.NS,SBI Cards,,,False,,False,,,False,,,False,FAIL,Insufficient data
 WAAREE.NS,Waaree Energies,,,False,,False,,,False,,,False,FAIL,Insufficient data
@@ -127,75 +127,75 @@ PB.NS,PB FinTech,,,False,,False,,,False,,,False,FAIL,Insufficient data
 L&T.NS,L&T Finance,,,False,,False,,,False,,,False,FAIL,Insufficient data
 RAIL.NS,Rail Vikas Nigam,,,False,,False,,,False,,,False,FAIL,Insufficient data
 UNO.NS,UNO Minda,,,False,,False,,,False,,,False,FAIL,Insufficient data
-NYKAA.NS,Nykaa,379.1,372.39,True,1.8,True,2026-12-17,0.13,True,0.0279,1.82,True,PASS,
+NYKAA.NS,Nykaa,385.0,374.68,True,2.75,True,2026-12-18,0.13,True,0.0274,2.0,True,PASS,
 AU.NS,AU Small Finance Bank,,,False,,False,,,False,,,False,FAIL,Insufficient data
-SUZLON.NS,Suzlon Energy,33.92,34.38,False,,False,,,False,,,False,FAIL,Not in uptrend
-NMDC.NS,NMDC,65.81,66.64,False,,False,,,False,,,False,FAIL,Not in uptrend
+SUZLON.NS,Suzlon Energy,33.46,34.21,False,,False,,,False,,,False,FAIL,Not in uptrend
+NMDC.NS,NMDC,66.95,66.7,True,0.37,True,2026-12-18,0.0,False,0.014,1.0,False,FAIL,EMA not rising
 IDFC.NS,IDFC First Bank,,,False,,False,,,False,,,False,FAIL,Insufficient data
-DIXON.NS,Dixon Technologies,12680.0,12745.52,False,,False,,,False,,,False,FAIL,Not in uptrend
+DIXON.NS,Dixon Technologies,12942.0,12781.25,True,1.26,True,2026-12-18,0.0,False,0.0337,2.36,False,FAIL,EMA not rising
 BHARAT.NS,Bharat Forge,,,False,,False,,,False,,,False,FAIL,Insufficient data
 AUROBINDO.NS,Aurobindo Pharma,,,False,,False,,,False,,,False,FAIL,Insufficient data
 TORRENT.NS,Torrent Power,,,False,,False,,,False,,,False,FAIL,Insufficient data
-INDUSINDBK.NS,Indusind Bank,985.7,968.35,True,1.79,True,2026-12-17,0.3,True,0.0275,1.72,True,PASS,
+INDUSINDBK.NS,Indusind Bank,1015.45,976.92,True,3.94,True,2026-12-18,0.1,True,0.0281,1.9,True,PASS,
 YES.NS,Yes Bank,,,False,,False,,,False,,,False,FAIL,Insufficient data
-OIL.NS,Oil India,423.6,427.0,False,,False,,,False,,,False,FAIL,Not in uptrend
-PRESTIGE.NS,Prestige Estates Projects,1698.9,1750.05,False,,False,,,False,,,False,FAIL,Not in uptrend
-FORTIS.NS,Fortis Healthcare,894.7,876.36,True,2.09,True,2026-12-17,0.3,True,0.0252,2.64,True,PASS,
+OIL.NS,Oil India,431.5,427.82,True,0.86,True,2026-12-18,0.0,False,0.0184,0.95,False,FAIL,EMA not rising
+PRESTIGE.NS,Prestige Estates Projects,1659.7,1733.62,False,,False,,,False,,,False,FAIL,Not in uptrend
+FORTIS.NS,Fortis Healthcare,909.55,882.4,True,3.08,True,2026-12-18,0.09,True,0.0249,2.61,True,PASS,
 PHOENIX.NS,Phoenix Mills,,,False,,False,,,False,,,False,FAIL,Insufficient data
 BANK.NS,Bank of India,,,False,,False,,,False,,,False,FAIL,Insufficient data
-UPL.NS,UPL,508.0,532.12,False,,False,,,False,,,False,FAIL,Not in uptrend
+UPL.NS,UPL,502.15,526.67,False,,False,,,False,,,False,FAIL,Not in uptrend
 ORACLE.NS,Oracle Financial Services Software,,,False,,False,,,False,,,False,FAIL,Insufficient data
-ALKEM.NS,Alkem Laboratories,5219.5,5165.56,True,1.04,True,2026-12-17,0.0,False,0.0165,0.89,False,FAIL,EMA not rising
+ALKEM.NS,Alkem Laboratories,5392.5,5206.82,True,3.57,True,2026-12-18,0.0,True,0.0193,1.17,True,PASS,
 FEDERAL.NS,Federal Bank,,,False,,False,,,False,,,False,FAIL,Insufficient data
 OBEROI.NS,Oberoi Realty,,,False,,False,,,False,,,False,FAIL,Insufficient data
 GODREJ.NS,Godrej Properties,,,False,,False,,,False,,,False,FAIL,Insufficient data
 STEEL.NS,Steel Authority of India,,,False,,False,,,False,,,False,FAIL,Insufficient data
 NALCO.NS,NALCO,,,False,,False,,,False,,,False,FAIL,Insufficient data
-PATANJALI.NS,Patanjali Foods,313.0,354.07,False,,False,,,False,,,False,FAIL,Not in uptrend
+PATANJALI.NS,Patanjali Foods,311.4,346.31,False,,False,,,False,,,False,FAIL,Not in uptrend
 LAURUS.NS,Laurus Labs,,,False,,False,,,False,,,False,FAIL,Insufficient data
-GLENMARK.NS,Glenmark Pharmaceuticals,3291.0,3053.31,True,7.78,True,2026-12-17,0.34,True,0.0394,3.87,True,PASS,
+GLENMARK.NS,Glenmark Pharmaceuticals,3246.5,3088.43,True,5.12,True,2026-12-18,0.34,True,0.0362,3.76,True,PASS,
 MAX.NS,Max Financial Services,,,False,,False,,,False,,,False,FAIL,Insufficient data
 COLGATE.NS,Colgate Palmolive,,,False,,False,,,False,,,False,FAIL,Insufficient data
-MCX.NS,MCX,4053.0,4027.51,True,0.63,True,2026-12-17,0.0,True,0.0299,2.54,True,PASS,
-IRCTC.NS,IRCTC,436.5,441.65,False,,False,,,False,,,False,FAIL,Not in uptrend
-COFORGE.NS,Coforge,2258.0,2235.06,True,1.03,True,2026-12-17,0.07,True,0.0267,3.53,True,PASS,
+MCX.NS,MCX,4140.5,4048.05,True,2.28,True,2026-12-18,0.0,True,0.0328,2.25,True,PASS,
+IRCTC.NS,IRCTC,437.85,440.96,False,,False,,,False,,,False,FAIL,Not in uptrend
+COFORGE.NS,Coforge,2330.0,2252.32,True,3.45,True,2026-12-18,0.07,True,0.0279,3.66,True,PASS,
 BHARAT.NS,Bharat Dynamics,,,False,,False,,,False,,,False,FAIL,Insufficient data
-APOLLOHOSP.NS,APL Apollo Tubes,9575.5,9421.04,True,1.64,True,2026-12-17,0.06,True,0.016,1.53,True,PASS,
-MPHASIS.NS,Mphasis,2415.0,2449.79,False,,False,,,False,,,False,FAIL,Not in uptrend
-BIOCON.NS,Biocon,430.0,406.48,True,5.79,True,2026-12-17,2.81,True,0.0282,4.55,True,PASS,
+APOLLOHOSP.NS,APL Apollo Tubes,9628.0,9458.67,True,1.79,True,2026-12-18,0.06,True,0.0163,1.55,True,PASS,
+MPHASIS.NS,Mphasis,2394.6,2439.75,False,,False,,,False,,,False,FAIL,Not in uptrend
+BIOCON.NS,Biocon,435.0,411.66,True,5.67,True,2026-12-18,2.81,True,0.0281,4.9,True,PASS,
 KALYAN.NS,Kalyan Jewellers,,,False,,False,,,False,,,False,FAIL,Insufficient data
 TUBE.NS,Tube Investment,,,False,,False,,,False,,,False,FAIL,Insufficient data
 PI.NS,PI Industries,,,False,,False,,,False,,,False,FAIL,Insufficient data
 360.NS,360 One WAM,,,False,,False,,,False,,,False,FAIL,Insufficient data
-VOLTAS.NS,Voltas,1211.3,1222.16,False,,False,,,False,,,False,FAIL,Not in uptrend
-HUDCO.NS,HUDCO,149.49,151.43,False,,False,,,False,,,False,FAIL,Not in uptrend
-SUPREME.NS,Supreme Industries,27.46,28.13,False,,False,,,False,,,False,FAIL,Not in uptrend
-PETRONET.NS,Petronet LNG,335.5,336.52,False,,False,,,False,,,False,FAIL,Not in uptrend
-KEI.NS,KEI Industries,3703.0,3750.46,False,,False,,,False,,,False,FAIL,Not in uptrend
-IREDA.NS,IREDA,115.84,119.6,False,,False,,,False,,,False,FAIL,Not in uptrend
+VOLTAS.NS,Voltas,1201.0,1218.31,False,,False,,,False,,,False,FAIL,Not in uptrend
+HUDCO.NS,HUDCO,152.17,151.56,True,0.4,True,2026-12-18,0.0,False,0.0254,1.24,False,FAIL,EMA not rising
+SUPREME.NS,Supreme Industries,27.87,28.08,False,,False,,,False,,,False,FAIL,Not in uptrend
+PETRONET.NS,Petronet LNG,340.05,337.16,True,0.86,True,2026-12-18,0.0,True,0.0246,1.85,True,PASS,
+KEI.NS,KEI Industries,3641.6,3730.67,False,,False,,,False,,,False,FAIL,Not in uptrend
+IREDA.NS,IREDA,113.43,118.48,False,,False,,,False,,,False,FAIL,Not in uptrend
 CONTAINER.NS,Container Corporation of India,,,False,,False,,,False,,,False,FAIL,Insufficient data
 DALMIA.NS,Dalmia Bharat,,,False,,False,,,False,,,False,FAIL,Insufficient data
 PAGE.NS,Page Industries,,,False,,False,,,False,,,False,FAIL,Insufficient data
-ASTRAL.NS,Astral,1233.0,1233.8,False,,False,,,False,,,False,FAIL,Not in uptrend
-PREMIER.NS,Premier Energies,2.54,2.63,False,,False,,,False,,,False,FAIL,Not in uptrend
+ASTRAL.NS,Astral,1221.3,1231.53,False,,False,,,False,,,False,FAIL,Not in uptrend
+PREMIER.NS,Premier Energies,2.52,2.61,False,,False,,,False,,,False,FAIL,Not in uptrend
 BLUE.NS,Blue Star,,,False,,False,,,False,,,False,FAIL,Insufficient data
 JUBILANT.NS,Jubilant FoodWorks,,,False,,False,,,False,,,False,FAIL,Insufficient data
 TATA.NS,Tata Elxsi,,,False,,False,,,False,,,False,FAIL,Insufficient data
-NBCC.NS,NBCC,72.8,73.86,False,,False,,,False,,,False,FAIL,Not in uptrend
+NBCC.NS,NBCC,72.29,73.57,False,,False,,,False,,,False,FAIL,Not in uptrend
 KPIT.NS,KPIT Technologies,,,False,,False,,,False,,,False,FAIL,Insufficient data
 EXIDE.NS,Exide Industries,,,False,,False,,,False,,,False,FAIL,Insufficient data
-CDSL.NS,CDSL,1416.0,1417.63,False,,False,,,False,,,False,FAIL,Not in uptrend
-DELHIVERY.NS,Delhivery,475.4,468.7,True,1.43,True,2026-12-17,0.07,True,0.0235,1.13,True,PASS,
-SONA.NS,Sona BLW Precision Forgings,137.98,140.93,False,,False,,,False,,,False,FAIL,Not in uptrend
-LICI.NS,LIC Housing Finance,413.9,411.08,True,0.69,True,2026-12-17,0.0,True,0.0151,0.72,True,PASS,
-IIFL.NS,IIFL Finance,527.95,539.3,False,,False,,,False,,,False,FAIL,Not in uptrend
-NUVAMA.NS,Nuvama Wealth Management,1775.0,1777.29,False,,False,,,False,,,False,FAIL,Not in uptrend
-KAYNES.NS,Kaynes Technology India,2595.9,2676.81,False,,False,,,False,,,False,FAIL,Not in uptrend
+CDSL.NS,CDSL,1416.3,1417.39,False,,False,,,False,,,False,FAIL,Not in uptrend
+DELHIVERY.NS,Delhivery,472.7,469.43,True,0.7,True,2026-12-18,0.07,True,0.0238,1.15,True,PASS,
+SONA.NS,Sona BLW Precision Forgings,134.03,139.67,False,,False,,,False,,,False,FAIL,Not in uptrend
+LICI.NS,LIC Housing Finance,414.6,411.72,True,0.7,True,2026-12-18,0.0,True,0.015,0.76,True,PASS,
+IIFL.NS,IIFL Finance,523.15,536.37,False,,False,,,False,,,False,FAIL,Not in uptrend
+NUVAMA.NS,Nuvama Wealth Management,1781.2,1778.0,True,0.18,True,2026-12-18,0.0,False,0.0289,1.49,False,FAIL,EMA not rising
+KAYNES.NS,Kaynes Technology India,2624.9,2667.38,False,,False,,,False,,,False,FAIL,Not in uptrend
 TATA.NS,Tata Technologies,,,False,,False,,,False,,,False,FAIL,Insufficient data
-SYNGENE.NS,Syngene International,437.1,444.51,False,,False,,,False,,,False,FAIL,Not in uptrend
-MANAPPURAM.NS,Manappuram Finance,252.5,261.92,False,,False,,,False,,,False,FAIL,Not in uptrend
-PNB.NS,PNB Housing Finance,143.86,146.82,False,,False,,,False,,,False,FAIL,Not in uptrend
+SYNGENE.NS,Syngene International,443.6,444.34,False,,False,,,False,,,False,FAIL,Not in uptrend
+MANAPPURAM.NS,Manappuram Finance,255.0,260.66,False,,False,,,False,,,False,FAIL,Not in uptrend
+PNB.NS,PNB Housing Finance,148.7,147.16,True,1.04,True,2026-12-18,0.0,False,0.0263,1.81,False,FAIL,EMA not rising
 PIRAMAL.NS,Piramal Pharma,,,False,,False,,,False,,,False,FAIL,Insufficient data
 BANDHAN.NS,Bandhan Bank,,,False,,False,,,False,,,False,FAIL,Insufficient data
-AMBER.NS,Amber Enterprises,6528.0,6741.7,False,,False,,,False,,,False,FAIL,Not in uptrend
+AMBER.NS,Amber Enterprises,6515.0,6700.48,False,,False,,,False,,,False,FAIL,Not in uptrend
 INOX.NS,Inox Wind,,,False,,False,,,False,,,False,FAIL,Insufficient data
