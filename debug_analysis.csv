@@ -30,7 +30,7 @@ WIPRO.NS,Wipro,182.13,189.21,False,,False,,,False,,,False,FAIL,Not in uptrend
 ETERNAL.NS,Eternal,407.15,403.45,True,0.92,True,2026-12-24,0.0,True,0.0217,2.37,True,PASS,
 ASIANPAINT.NS,Asian Paints,2470.0,2534.42,False,,False,,,False,,,False,FAIL,Not in uptrend
 HINDUSTAN.NS,Hindustan Zinc,,,False,,False,,,False,,,False,FAIL,Insufficient data
-BAJAJ-AUTO.NS,Bajaj Auto,10385.0,10391.34,False,,False,,,False,,,False,FAIL,Not in uptrend
+BAJAJ-AUTO.NS,Bajaj Auto,10385.0,10391.33,False,,False,,,False,,,False,FAIL,Not in uptrend
 COALINDIA.NS,Coal India,383.0,385.94,False,,False,,,False,,,False,FAIL,Not in uptrend
 ADANIENT.NS,Adani Enterprises,2286.8,2360.98,False,,False,,,False,,,False,FAIL,Not in uptrend
 POWERGRID.NS,Power Grid Corporation of India,267.8,266.93,True,0.33,True,2026-12-24,0.0,True,0.0168,0.48,True,PASS,
@@ -127,7 +127,7 @@ PB.NS,PB FinTech,,,False,,False,,,False,,,False,FAIL,Insufficient data
 L&T.NS,L&T Finance,,,False,,False,,,False,,,False,FAIL,Insufficient data
 RAIL.NS,Rail Vikas Nigam,,,False,,False,,,False,,,False,FAIL,Insufficient data
 UNO.NS,UNO Minda,,,False,,False,,,False,,,False,FAIL,Insufficient data
-NYKAA.NS,Nykaa,375.75,377.12,False,,False,,,False,,,False,FAIL,Not in uptrend
+NYKAA.NS,Nykaa,375.75,377.11,False,,False,,,False,,,False,FAIL,Not in uptrend
 AU.NS,AU Small Finance Bank,,,False,,False,,,False,,,False,FAIL,Insufficient data
 SUZLON.NS,Suzlon Energy,31.0,32.58,False,,False,,,False,,,False,FAIL,Not in uptrend
 NMDC.NS,NMDC,65.1,65.93,False,,False,,,False,,,False,FAIL,Not in uptrend
